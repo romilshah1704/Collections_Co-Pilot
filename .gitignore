@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Cursor workspace internals (not part of the demo)
+agent-transcripts/
+mcps/
+terminals/
+assets/
+
+# Canvas runtime artifacts
+*.canvas.status.json
+
+# Build output (future HTML export)
+dist/
+build/
+.cache/
+
+# Temporary scripts
+_setup_repo.py
+_extract_avatar.py

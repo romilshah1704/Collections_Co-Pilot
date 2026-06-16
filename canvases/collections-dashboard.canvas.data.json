@@ -1,0 +1,25 @@
+{
+  "tab": "micromarket",
+  "products": [
+    "BL_New",
+    "BL_Old",
+    "F_BL",
+    "STPL_New",
+    "PL",
+    "CV",
+    "POC_New"
+  ],
+  "mob": "All",
+  "buckets": [
+    "00.Current",
+    "02.31-60",
+    "03.61-90",
+    "01.1-30",
+    "07.181-365"
+  ],
+  "zones": [
+    "East",
+    "North-1"
+  ],
+  "microView": "Field A."
+}
