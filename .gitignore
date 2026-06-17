@@ -41,3 +41,7 @@ build/
 # Temporary scripts
 _setup_repo.py
 _extract_avatar.py
+
+# Portable Node (local only)
+.tools/
+
